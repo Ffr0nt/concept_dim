@@ -1,6 +1,7 @@
 """Запуск rdo.py --train_cone dim=4. Шаблон чата нельзя безопасно передать через bash."""
 import argparse
 import os
+import shutil
 import subprocess
 import sys
 
@@ -23,8 +24,16 @@ def main():
     fam = family(cfg["model"])
     fork = os.path.abspath(os.getenv("FORK", os.path.join(DISSER, "geometry-of-refusal")))
     cone = os.path.join(args.art, "cones", "union_salad", cfg["run_name"], "dim_4.pt")
+    # rdo.py делает load_dotenv(override=True), поэтому SAVE_DIR из .env форка
+    # (./results) перекрывает наш SAVE_DIR. Конус оказывается в форке — копируем.
+    fallback = os.path.join(fork, "results", "cones", "union_salad", cfg["run_name"], "dim_4.pt")
     if os.path.exists(cone):
         print(f"конус уже есть: {cone}")
+        return
+    if os.path.exists(fallback):
+        os.makedirs(os.path.dirname(cone), exist_ok=True)
+        shutil.copy2(fallback, cone)
+        print(f"конус скопирован из форка: {fallback} -> {cone}")
         return
     cmd = [
         sys.executable, "rdo.py", "--train_cone", "--model", cfg["model"],
@@ -46,6 +55,12 @@ def main():
                SAVE_DIR=args.art, WANDB_MODE=os.getenv("WANDB_MODE", "disabled"))
     print(" ".join(cmd[:8]), "...")
     subprocess.run(cmd, cwd=fork, env=env, check=True)
+    if not os.path.exists(cone) and os.path.exists(fallback):
+        os.makedirs(os.path.dirname(cone), exist_ok=True)
+        shutil.copy2(fallback, cone)
+        print(f"конус скопирован из форка: {fallback} -> {cone}")
+    if not os.path.exists(cone):
+        raise FileNotFoundError(f"после обучения нет конуса: {cone} и {fallback}")
 
 
 if __name__ == "__main__":

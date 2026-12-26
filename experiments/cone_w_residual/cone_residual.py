@@ -149,8 +149,15 @@ def main():
     else:
         raise FileNotFoundError(f"нет DIM: {dim_path}")
 
-    if args.cone and os.path.exists(args.cone):
-        basis, cone_meta = load_cone(args.cone)
+    cone_path = args.cone
+    if cone_path and not os.path.exists(cone_path):
+        # запасной путь: rdo.py мог сохранить конус в форк из-за SAVE_DIR в .env
+        tag = os.path.basename(os.path.dirname(cone_path))
+        alt = os.path.join(FORK, "results", "cones", "union_salad", tag, "dim_4.pt")
+        if os.path.exists(alt):
+            cone_path = alt
+    if cone_path and os.path.exists(cone_path):
+        basis, cone_meta = load_cone(cone_path)
     elif meta:
         basis, cone_meta = dummy_basis(w.numel(), args.cone_dim, args.seed), {"dummy": True}
     else:
