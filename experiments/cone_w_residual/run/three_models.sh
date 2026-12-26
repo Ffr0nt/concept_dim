@@ -37,5 +37,7 @@ for run in $MODELS; do
   "$PY" "$ROOT/train_cone.py" --config "$cfg" --art "$art" --seed "$SEED"
   "$PY" "$ROOT/cone_residual.py" --config "$cfg" --cone "$cone" --out "$art/eval" \
     --n-samples "$N_SAMPLES" --seed "$SEED"
+  "$PY" "$ROOT/generate_sr.py" --config "$cfg" --eval "$art/eval" --out "$art/strongreject" \
+    --batch-size "${GEN_BATCH:-16}"
 done
-echo "готово: $ROOT/artifacts/<run>/eval/eval.json"
+echo "готово: $ROOT/artifacts/<run>/eval/eval.json и strongreject/generations/"

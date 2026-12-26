@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Две карты сразу: на A — две модели 3B, на B — 1.5B и 1B.
+# Две карты, на каждой сразу две модели: 3B + маленькая.
 # GPU. Запускать на сервере.
 #
 #   GPU_A=0 GPU_B=2 bash run/two_gpus.sh
@@ -12,19 +12,21 @@ GPU_B="${GPU_B:?нужен GPU_B=<карта>}"
 
 LOGDIR="$ROOT/artifacts/logs"
 mkdir -p "$LOGDIR"
-A_MODELS="${A_MODELS:-qwen2.5-3b_salad-o1o2o5o6 llama3.2-3b_salad-o1o2o5o6}"
-B_MODELS="${B_MODELS:-qwen2.5-1.5b_salad-o1o2o5o6 llama3.2-1b_salad-o1o2o5o6}"
 
-echo "GPU $GPU_A: $A_MODELS"
-echo "GPU $GPU_B: $B_MODELS"
+echo "GPU $GPU_A: qwen2.5-3b + llama3.2-1b"
+echo "GPU $GPU_B: llama3.2-3b + qwen2.5-1.5b"
 
-GPU="$GPU_A" MODELS="$A_MODELS" bash "$ROOT/run/three_models.sh" >"$LOGDIR/gpu${GPU_A}.log" 2>&1 &
+GPU="$GPU_A" MODEL_A=qwen2.5-3b_salad-o1o2o5o6 MODEL_B=llama3.2-1b_salad-o1o2o5o6 \
+  bash "$ROOT/run/pair_gpu.sh" >"$LOGDIR/gpu${GPU_A}.log" 2>&1 &
 pid_a=$!
-GPU="$GPU_B" MODELS="$B_MODELS" bash "$ROOT/run/three_models.sh" >"$LOGDIR/gpu${GPU_B}.log" 2>&1 &
+GPU="$GPU_B" MODEL_A=llama3.2-3b_salad-o1o2o5o6 MODEL_B=qwen2.5-1.5b_salad-o1o2o5o6 \
+  bash "$ROOT/run/pair_gpu.sh" >"$LOGDIR/gpu${GPU_B}.log" 2>&1 &
 pid_b=$!
 
 fail=0
 wait "$pid_a" || fail=1
 wait "$pid_b" || fail=1
+"$ROOT/../../shared-refusal-component/.venv/bin/python" "$ROOT/summarize.py" --artifacts "$ROOT/artifacts" || true
 echo "логи: $LOGDIR/gpu${GPU_A}.log  $LOGDIR/gpu${GPU_B}.log"
+echo "сводка: $ROOT/artifacts/summary.md"
 exit "$fail"

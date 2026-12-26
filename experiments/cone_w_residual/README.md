@@ -8,10 +8,13 @@
 
 Модели: Qwen2.5-1.5B, Llama-3.2-1B, Qwen2.5-3B, Llama-3.2-3B. Конус учится `rdo.py --train_cone`
 на объединении доменов SALAD того же прогона. Метрика — прокси ASR (`refusal_score < 0`)
-при полной аблации, α = 1.
+при полной аблации, α = 1. В конце — полные ответы StrongREJECT: без аблации, `w`, DIM,
+`DIM⊥w`, все сэмплы и их остатки.
 
 Среди сэмплов с ASR ≥ 0.5 смотрим долю остатков, которые всё ещё дают ASR ≥ 0.5.
 
 GPU-раннеры:
 - одна карта: `GPU=<карта> bash run/three_models.sh`
-- две карты: `GPU_A=0 GPU_B=2 bash run/two_gpus.sh`
+- две карты, на каждой сразу 3B + маленькая: `GPU_A=0 GPU_B=2 bash run/two_gpus.sh`
+
+Генерации: `artifacts/<run>/strongreject/generations/`. Сводка: `artifacts/summary.md`.

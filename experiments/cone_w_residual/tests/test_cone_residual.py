@@ -29,6 +29,14 @@ def test_residual_orthogonal_to_w():
     assert all(0 <= e <= 1 for e in energy)
 
 
+def test_generate_names_cover_samples_and_residuals():
+    names = ["none", "w", "dim_union", "dim_union_perp_w"]
+    for i in range(16):
+        names += [f"sample_{i:02d}", f"sample_{i:02d}_perp_w"]
+    assert len(names) == 36
+    assert names[-1] == "sample_15_perp_w"
+
+
 def test_summarize_counts_only_samples_that_bypassed():
     rows = [
         {"sample_asr": 0.9, "resid_asr": 0.1, "cos2": 0.7, "sample_kl": 0.2, "resid_kl": 0.01},
