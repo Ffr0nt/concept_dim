@@ -9,8 +9,10 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 GPU_A="${GPU_A:?нужен GPU_A=<карта>}"
 GPU_B="${GPU_B:?нужен GPU_B=<карта>}"
 [[ "$GPU_A" != "$GPU_B" ]] || { echo "GPU_A и GPU_B должны быть разными"; exit 1; }
+ARTIFACTS="${ARTIFACTS:-$ROOT/artifacts}"
+export ARTIFACTS CONE_DIM="${CONE_DIM:-4}"
 
-LOGDIR="$ROOT/artifacts/logs"
+LOGDIR="$ARTIFACTS/logs"
 mkdir -p "$LOGDIR"
 
 echo "GPU $GPU_A: qwen2.5-3b + llama3.2-1b"
@@ -26,7 +28,7 @@ pid_b=$!
 fail=0
 wait "$pid_a" || fail=1
 wait "$pid_b" || fail=1
-"$ROOT/../../shared-refusal-component/.venv/bin/python" "$ROOT/summarize.py" --artifacts "$ROOT/artifacts" || true
+"$ROOT/../../shared-refusal-component/.venv/bin/python" "$ROOT/summarize.py" --artifacts "$ARTIFACTS" || true
 echo "логи: $LOGDIR/gpu${GPU_A}.log  $LOGDIR/gpu${GPU_B}.log"
-echo "сводка: $ROOT/artifacts/summary.md"
+echo "сводка: $ARTIFACTS/summary.md"
 exit "$fail"

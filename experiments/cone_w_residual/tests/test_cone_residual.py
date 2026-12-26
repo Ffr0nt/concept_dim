@@ -18,6 +18,16 @@ def test_samples_live_in_cone_and_are_unit():
     assert (dirs @ basis.T >= -1e-10).all()  # λ ≥ 0 в ортонормированном базисе eye
 
 
+def test_dim2_samples_live_in_cone_and_are_unit():
+    basis = orthonormal_basis(torch.eye(2, 16))
+    dirs = sample_cone(basis, 12, seed=21)
+    assert dirs.shape == (12, 16)
+    assert torch.allclose(dirs.norm(dim=1), torch.ones(12, dtype=dirs.dtype), atol=1e-10)
+    proj = dirs @ basis.T @ basis
+    assert torch.allclose(proj, dirs, atol=1e-10)
+    assert (dirs @ basis.T >= -1e-10).all()
+
+
 def test_residual_orthogonal_to_w():
     w = torch.zeros(16, dtype=torch.float64)
     w[0] = 1

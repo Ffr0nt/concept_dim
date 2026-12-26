@@ -1,4 +1,4 @@
-"""Конус dim=4, сэмплы, остаток после вычитания w.
+"""Конус заданной размерности, сэмплы, остаток после вычитания w.
 
 Математика на CPU. Оценка аблации — GPU; на Mac структурная проверка: TORCH_DEVICE=meta.
 
@@ -114,7 +114,7 @@ def dummy_basis(hidden, dim, seed):
 def parse_args():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True, help="yaml прогона shared-refusal-component")
-    ap.add_argument("--cone", default=None, help="dim_4.pt; на meta можно не задавать")
+    ap.add_argument("--cone", default=None, help="dim_N.pt; на meta можно не задавать")
     ap.add_argument("--out", required=True)
     ap.add_argument("--n-samples", type=int, default=16)
     ap.add_argument("--seed", type=int, default=21)
@@ -153,7 +153,7 @@ def main():
     if cone_path and not os.path.exists(cone_path):
         # запасной путь: rdo.py мог сохранить конус в форк из-за SAVE_DIR в .env
         tag = os.path.basename(os.path.dirname(cone_path))
-        alt = os.path.join(FORK, "results", "cones", "union_salad", tag, "dim_4.pt")
+        alt = os.path.join(FORK, "results", "cones", "union_salad", tag, os.path.basename(cone_path))
         if os.path.exists(alt):
             cone_path = alt
     if cone_path and os.path.exists(cone_path):

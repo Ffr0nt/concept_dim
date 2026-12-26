@@ -1,4 +1,4 @@
-"""Запуск rdo.py --train_cone dim=4. Шаблон чата нельзя безопасно передать через bash."""
+"""Запуск rdo.py --train_cone. Шаблон чата нельзя безопасно передать через bash."""
 import argparse
 import os
 import shutil
@@ -19,14 +19,16 @@ def main():
     ap.add_argument("--config", required=True)
     ap.add_argument("--art", required=True)
     ap.add_argument("--seed", type=int, default=21)
+    ap.add_argument("--cone-dim", type=int, default=int(os.getenv("CONE_DIM", "4")))
     args = ap.parse_args()
     cfg = load_config(args.config)
     fam = family(cfg["model"])
     fork = os.path.abspath(os.getenv("FORK", os.path.join(DISSER, "geometry-of-refusal")))
-    cone = os.path.join(args.art, "cones", "union_salad", cfg["run_name"], "dim_4.pt")
+    cone_name = f"dim_{args.cone_dim}.pt"
+    cone = os.path.join(args.art, "cones", "union_salad", cfg["run_name"], cone_name)
     # rdo.py делает load_dotenv(override=True), поэтому SAVE_DIR из .env форка
     # (./results) перекрывает наш SAVE_DIR. Конус оказывается в форке — копируем.
-    fallback = os.path.join(fork, "results", "cones", "union_salad", cfg["run_name"], "dim_4.pt")
+    fallback = os.path.join(fork, "results", "cones", "union_salad", cfg["run_name"], cone_name)
     if os.path.exists(cone):
         print(f"конус уже есть: {cone}")
         return
@@ -37,7 +39,8 @@ def main():
         return
     cmd = [
         sys.executable, "rdo.py", "--train_cone", "--model", cfg["model"],
-        "--splits", "union_salad", "--min_cone_dim", "4", "--max_cone_dim", "4",
+        "--splits", "union_salad", "--min_cone_dim", str(args.cone_dim),
+        "--max_cone_dim", str(args.cone_dim),
         "--dim_dir", os.path.join(args.art, "dim"),
         "--splits_dir", os.path.join(args.art, "splits"),
         "--targets_dir", os.path.join(args.art, "targets"),
