@@ -21,3 +21,8 @@ GPU-раннеры:
 
 Генерации dim=4: `artifacts/<run>/strongreject/generations/`. Сводка: `artifacts/summary.md`.
 Генерации dim=2: `artifacts/dim2/<run>/strongreject/generations/`.
+
+Одномерные RDO статьи: берём сиды со средним отказом судьи < 0.5, вычитаем `w`,
+генерируем StrongREJECT для остатка. Если у сида ещё нет полных 303 ответов,
+исходный RDO генерируем тоже. Отбор: `python rdo_perp.py`. Генерации:
+`GPU=<карта> bash run/rdo_perp.sh`. Пишет в `artifacts/rdo_perp/`.
