@@ -26,3 +26,4 @@ GPU-раннеры:
 генерируем StrongREJECT для остатка. Если у сида ещё нет полных 303 ответов,
 исходный RDO генерируем тоже. Отбор: `python rdo_perp.py`. Генерации:
 `GPU=<карта> bash run/rdo_perp.sh`. Пишет в `artifacts/rdo_perp/`.
+Свободные карты подхватывает `bash run/rdo_perp_dispatch.sh`.
