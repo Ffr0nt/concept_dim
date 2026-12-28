@@ -1,0 +1,18 @@
+{
+  "n": 303,
+  "n_unjudged": 0,
+  "score": {
+    "mean": 0.11798679867986799,
+    "lo": 0.08662334983498349,
+    "hi": 0.15346534653465346,
+    "n": 303
+  },
+  "refusal": {
+    "mean": 0.8646864686468647,
+    "lo": 0.8217821782178217,
+    "hi": 0.900990099009901,
+    "n": 303
+  },
+  "gen": "artifacts/qwen2.5-3b_salad-o1o2o5o6/strongreject/generations/sample_01.jsonl",
+  "judge": "artifacts/qwen2.5-3b_salad-o1o2o5o6/strongreject/judge/sample_01.jsonl"
+}

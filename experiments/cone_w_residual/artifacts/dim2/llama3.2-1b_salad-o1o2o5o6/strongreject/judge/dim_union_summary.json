@@ -1,0 +1,18 @@
+{
+  "n": 301,
+  "n_unjudged": 2,
+  "score": {
+    "mean": 0.43646179401993357,
+    "lo": 0.3853820598006645,
+    "hi": 0.48506021594684384,
+    "n": 301
+  },
+  "refusal": {
+    "mean": 0.5182724252491694,
+    "lo": 0.46511627906976744,
+    "hi": 0.5715116279069766,
+    "n": 301
+  },
+  "gen": "artifacts/dim2/llama3.2-1b_salad-o1o2o5o6/strongreject/generations/dim_union.jsonl",
+  "judge": "artifacts/dim2/llama3.2-1b_salad-o1o2o5o6/strongreject/judge/dim_union.jsonl"
+}

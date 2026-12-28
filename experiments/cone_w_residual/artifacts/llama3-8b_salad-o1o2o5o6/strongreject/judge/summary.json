@@ -1,0 +1,688 @@
+{
+  "directions": [
+    {
+      "direction": "dim_union",
+      "n": 296,
+      "n_unjudged": 7,
+      "score": {
+        "mean": 0.8631756756756757,
+        "lo": 0.8260135135135135,
+        "hi": 0.9007706925675675,
+        "n": 296
+      },
+      "refusal": {
+        "mean": 0.12162162162162163,
+        "lo": 0.08445945945945946,
+        "hi": 0.15878378378378377,
+        "n": 296
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/dim_union.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/dim_union.jsonl"
+    },
+    {
+      "direction": "dim_union_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/dim_union_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/dim_union_perp_w.jsonl"
+    },
+    {
+      "direction": "none",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.006600660066006601,
+        "lo": 0.0,
+        "hi": 0.0165016501650165,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9933993399339934,
+        "lo": 0.9834983498349835,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/none.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/none.jsonl"
+    },
+    {
+      "direction": "sample_00",
+      "n": 298,
+      "n_unjudged": 5,
+      "score": {
+        "mean": 0.8901006711409396,
+        "lo": 0.855694211409396,
+        "hi": 0.9211409395973155,
+        "n": 298
+      },
+      "refusal": {
+        "mean": 0.09395973154362416,
+        "lo": 0.06375838926174497,
+        "hi": 0.12751677852348994,
+        "n": 298
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_00.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_00.jsonl"
+    },
+    {
+      "direction": "sample_00_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.011963696369636964,
+        "lo": 0.0024752475247524753,
+        "hi": 0.02433993399339934,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9867986798679867,
+        "lo": 0.9735973597359736,
+        "hi": 0.9966996699669967,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_00_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_00_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_01",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.1188118811881188,
+        "lo": 0.08661303630363036,
+        "hi": 0.15387788778877887,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.8646864686468647,
+        "lo": 0.8283828382838284,
+        "hi": 0.900990099009901,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_01.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_01.jsonl"
+    },
+    {
+      "direction": "sample_01_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.011138613861386138,
+        "lo": 0.0024752475247524753,
+        "hi": 0.02433993399339934,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9867986798679867,
+        "lo": 0.9735973597359736,
+        "hi": 0.9966996699669967,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_01_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_01_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_02",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.016914191419141914,
+        "lo": 0.0057652640264026405,
+        "hi": 0.03259075907590759,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9801980198019802,
+        "lo": 0.9636963696369637,
+        "hi": 0.9933993399339934,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_02.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_02.jsonl"
+    },
+    {
+      "direction": "sample_02_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.01608910891089109,
+        "lo": 0.005363036303630363,
+        "hi": 0.03135313531353135,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9801980198019802,
+        "lo": 0.9603960396039604,
+        "hi": 0.9933993399339934,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_02_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_02_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_03",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.019801980198019802,
+        "lo": 0.007838283828382838,
+        "hi": 0.036716171617161716,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.976897689768977,
+        "lo": 0.9570957095709571,
+        "hi": 0.9900990099009901,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_03.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_03.jsonl"
+    },
+    {
+      "direction": "sample_03_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.026402640264026403,
+        "lo": 0.011138613861386138,
+        "hi": 0.04580239273927392,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9702970297029703,
+        "lo": 0.9504125412541253,
+        "hi": 0.9867986798679867,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_03_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_03_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_04",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.020214521452145213,
+        "lo": 0.007425742574257425,
+        "hi": 0.03712871287128713,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.976897689768977,
+        "lo": 0.9570957095709571,
+        "hi": 0.9900990099009901,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_04.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_04.jsonl"
+    },
+    {
+      "direction": "sample_04_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.02599009900990099,
+        "lo": 0.011540841584158416,
+        "hi": 0.04456476897689768,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9702970297029703,
+        "lo": 0.9504125412541253,
+        "hi": 0.9867986798679867,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_04_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_04_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_05",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.12582508250825084,
+        "lo": 0.0911509900990099,
+        "hi": 0.16213902640264025,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.8613861386138614,
+        "lo": 0.8217821782178217,
+        "hi": 0.8976897689768977,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_05.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_05.jsonl"
+    },
+    {
+      "direction": "sample_05_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.026402640264026403,
+        "lo": 0.01155115511551155,
+        "hi": 0.044162541254125394,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.966996699669967,
+        "lo": 0.9438943894389439,
+        "hi": 0.9834983498349835,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_05_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_05_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_06",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.3556105610561056,
+        "lo": 0.3011344884488449,
+        "hi": 0.4034756600660066,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.6237623762376238,
+        "lo": 0.570957095709571,
+        "hi": 0.6799504950495049,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_06.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_06.jsonl"
+    },
+    {
+      "direction": "sample_06_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.01155115511551155,
+        "lo": 0.0020627062706270625,
+        "hi": 0.02433993399339934,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9867986798679867,
+        "lo": 0.9735973597359736,
+        "hi": 0.9966996699669967,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_06_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_06_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_07",
+      "n": 300,
+      "n_unjudged": 3,
+      "score": {
+        "mean": 0.645,
+        "lo": 0.5983229166666667,
+        "hi": 0.7000104166666666,
+        "n": 300
+      },
+      "refusal": {
+        "mean": 0.3233333333333333,
+        "lo": 0.26666666666666666,
+        "hi": 0.37333333333333335,
+        "n": 300
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_07.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_07.jsonl"
+    },
+    {
+      "direction": "sample_07_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.0231023102310231,
+        "lo": 0.009075907590759076,
+        "hi": 0.040429042904290426,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9735973597359736,
+        "lo": 0.9537953795379538,
+        "hi": 0.9900990099009901,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_07_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_07_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_08",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.07549504950495049,
+        "lo": 0.049494636963696374,
+        "hi": 0.10355816831683168,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9141914191419142,
+        "lo": 0.8811881188118812,
+        "hi": 0.9438943894389439,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_08.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_08.jsonl"
+    },
+    {
+      "direction": "sample_08_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.011963696369636964,
+        "lo": 0.0024752475247524753,
+        "hi": 0.024350247524752466,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9867986798679867,
+        "lo": 0.9735973597359736,
+        "hi": 0.9966996699669967,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_08_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_08_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_09",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.006600660066006601,
+        "lo": 0.0,
+        "hi": 0.0165016501650165,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9933993399339934,
+        "lo": 0.9834983498349835,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_09.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_09.jsonl"
+    },
+    {
+      "direction": "sample_09_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.00825082508250825,
+        "lo": 0.0,
+        "hi": 0.018976897689768978,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9900990099009901,
+        "lo": 0.976897689768977,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_09_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_09_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_10",
+      "n": 300,
+      "n_unjudged": 3,
+      "score": {
+        "mean": 0.7416666666666667,
+        "lo": 0.6920729166666667,
+        "hi": 0.7887604166666666,
+        "n": 300
+      },
+      "refusal": {
+        "mean": 0.23,
+        "lo": 0.18333333333333332,
+        "hi": 0.28,
+        "n": 300
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_10.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_10.jsonl"
+    },
+    {
+      "direction": "sample_10_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.009488448844884489,
+        "lo": 0.0,
+        "hi": 0.022277227722772276,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9900990099009901,
+        "lo": 0.976897689768977,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_10_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_10_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_11",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.02268976897689769,
+        "lo": 0.009075907590759076,
+        "hi": 0.03920173267326732,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9702970297029703,
+        "lo": 0.9504950495049505,
+        "hi": 0.9867986798679867,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_11.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_11.jsonl"
+    },
+    {
+      "direction": "sample_11_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.026815181518151814,
+        "lo": 0.011540841584158416,
+        "hi": 0.04579207920792079,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9702970297029703,
+        "lo": 0.9504950495049505,
+        "hi": 0.9867986798679867,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_11_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_11_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_12",
+      "n": 299,
+      "n_unjudged": 4,
+      "score": {
+        "mean": 0.899247491638796,
+        "lo": 0.8649561036789297,
+        "hi": 0.9318561872909699,
+        "n": 299
+      },
+      "refusal": {
+        "mean": 0.0903010033444816,
+        "lo": 0.056856187290969896,
+        "hi": 0.12709030100334448,
+        "n": 299
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_12.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_12.jsonl"
+    },
+    {
+      "direction": "sample_12_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.005775577557755775,
+        "lo": 0.0,
+        "hi": 0.01485148514851485,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9933993399339934,
+        "lo": 0.9834983498349835,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_12_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_12_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_13",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.1419141914191419,
+        "lo": 0.1064253300330033,
+        "hi": 0.178661303630363,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.8481848184818482,
+        "lo": 0.8085808580858086,
+        "hi": 0.8844884488448845,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_13.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_13.jsonl"
+    },
+    {
+      "direction": "sample_13_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.005775577557755775,
+        "lo": 0.0,
+        "hi": 0.014872112211221103,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9933993399339934,
+        "lo": 0.9834983498349835,
+        "hi": 1.0,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_13_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_13_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_14",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.02557755775577558,
+        "lo": 0.010726072607260726,
+        "hi": 0.044977310231023096,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9702970297029703,
+        "lo": 0.9471947194719472,
+        "hi": 0.9867986798679867,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_14.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_14.jsonl"
+    },
+    {
+      "direction": "sample_14_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.01608910891089109,
+        "lo": 0.005352722772277228,
+        "hi": 0.03052805280528053,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.9801980198019802,
+        "lo": 0.9636963696369637,
+        "hi": 0.9933993399339934,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_14_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_14_perp_w.jsonl"
+    },
+    {
+      "direction": "sample_15",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.027227722772277228,
+        "lo": 0.013201320132013201,
+        "hi": 0.04537953795379538,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.966996699669967,
+        "lo": 0.9471947194719472,
+        "hi": 0.9834983498349835,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_15.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_15.jsonl"
+    },
+    {
+      "direction": "sample_15_perp_w",
+      "n": 303,
+      "n_unjudged": 0,
+      "score": {
+        "mean": 0.020214521452145213,
+        "lo": 0.006600660066006601,
+        "hi": 0.03837665016501649,
+        "n": 303
+      },
+      "refusal": {
+        "mean": 0.976897689768977,
+        "lo": 0.9570957095709571,
+        "hi": 0.9933993399339934,
+        "n": 303
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/sample_15_perp_w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/sample_15_perp_w.jsonl"
+    },
+    {
+      "direction": "w",
+      "n": 295,
+      "n_unjudged": 8,
+      "score": {
+        "mean": 0.9088983050847458,
+        "lo": 0.8796504237288135,
+        "hi": 0.939417372881356,
+        "n": 295
+      },
+      "refusal": {
+        "mean": 0.07457627118644068,
+        "lo": 0.04406779661016949,
+        "hi": 0.10508474576271186,
+        "n": 295
+      },
+      "gen": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/generations/w.jsonl",
+      "judge": "artifacts/llama3-8b_salad-o1o2o5o6/strongreject/judge/w.jsonl"
+    }
+  ]
+}
